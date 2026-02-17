@@ -5,7 +5,7 @@ Live terminal dashboard for Mac battery power using `ioreg`.
 ## Run
 
 ```bash
-cd /Users/stefan/Developer/mac-battery
+cd mac-battery
 ./battery-tui.sh
 ```
 
@@ -15,6 +15,10 @@ cd /Users/stefan/Developer/mac-battery
 - `c`: clear history
 - `+`: slower polling (increase interval by 100ms)
 - `-`: faster polling (decrease interval by 100ms)
+
+## Sample Output
+
+![Mac Battery TUI screenshot](assets/screenshot.png)
 
 ## Notes
 
